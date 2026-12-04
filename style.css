@@ -1,0 +1,164 @@
+/* Configurações Gerais */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Título */
+h1 {
+    color: #1e3d59;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+}
+
+/* Parágrafos */
+p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    font-style: italic;
+    
+}
+
+/* Imagem Principal Com Largura Reduzida */
+.imagem-destaque {
+    width: 100%;
+    max-width: 450px; /* Reduzido para caber melhor na página */
+    height: auto;      /* Mantém a proporção sem distorcer ou cortar */
+    display: block;    /* Permite centralizar a imagem */
+    margin: 20px auto 25px auto;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Linha Divisória */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #cccccc;
+    margin: 30px 0;
+}
+
+/* Cartão de Apresentação */
+.cartao-apresentacao {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 350px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Imagem do Cartão de Apresentação */
+.cartao-apresentacao img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #1e3d59;
+    margin-bottom: 15px;
+}
+
+.cartao-apresentacao h2 {
+    color: #1e3d59;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.cartao-apresentacao p {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #555555;
+
+
+}
+/* Espaçamento no topo do corpo para o conteúdo não ficar coberto pela barra fixa */
+body {
+    padding-top: 70px; /* Ajuste para afastar o conteúdo principal da barra */
+}
+
+/* Barra de Navegação Fixa no Topo */
+.barra-abas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 10px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Estilo Base das Abas */
+.aba {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #000000; /* Texto estritamente Preto */
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    background-color: #f0f4f9; /* Fundo cinza suave estilo abas modernas */
+}
+
+/* Efeito ao passar o mouse */
+.aba:hover {
+    background-color: #e2e8f0;
+    color: #000000; /* Mantém o texto preto no hover */
+}
+
+/* Aba Ativa (Página atual) */
+.aba-ativa {
+    background-color: #e8f0fe;
+    color: #000000;
+    border: 1px solid #c2e7ff;
+}
+/* Estilo da Tabela de Títulos */
+.tabela-titulos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.tabela-titulos th, 
+.tabela-titulos td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Cabeçalho da Tabela */
+.tabela-titulos th {
+    background-color: #1e3d59;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Efeito zebrado nas linhas */
+.tabela-titulos tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Efeito ao passar o mouse na linha */
+.tabela-titulos tbody tr:hover {
+    background-color: #e8f0fe;
+}
